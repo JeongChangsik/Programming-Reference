@@ -1,0 +1,4 @@
+sequenceDiagram
+    Client->>Singleton: Get instance
+    Singleton->>Singleton: Initialize once or reuse
+    Singleton-->>Client: Instance

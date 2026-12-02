@@ -1,0 +1,7 @@
+flowchart TD
+    A[Awake] --> B{Duplicate in scope?}
+    B -->|Yes| C[Destroy duplicate]
+    B -->|No| D[Register]
+    D --> E{Persistent?}
+    E -->|Yes| F[Survive scene unload]
+    E -->|No| G[Destroy on owning scene unload]
