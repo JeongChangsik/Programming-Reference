@@ -1,0 +1,6 @@
+sequenceDiagram
+    UI->>Subject: Subscribe
+    Log->>Subject: Subscribe
+    Subject->>UI: Notify(change)
+    Subject->>Log: Notify(change)
+    UI->>Subject: Unsubscribe

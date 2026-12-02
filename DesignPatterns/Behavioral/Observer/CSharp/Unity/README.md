@@ -1,0 +1,2 @@
+# Unity
+폴더를 Assets에 복사하고 활성 GameObject에 Health와 ObserverExample을 붙인 뒤 health를 연결한다. HealthListener에 source를 연결하면 직접 이벤트를 수신한다. 채널 방식은 Create > Patterns > Observer > Health Channel 에셋을 만들고 HealthChannelPublisher와 HealthChannelListener에 동일 에셋을 연결한다. Publisher에 source도 연결한다. 기본 체력 100에서 20 감소 알림을 확인한다. Start 호출 순서는 보장되지 않으므로 초기 로그와 변경 로그의 순서는 달라질 수 있다. 채널은 상태 저장소가 아니며 재활성화 시 과거 알림을 재생하지 않는다. 실제 UI는 재활성화 시 현재 상태를 별도로 동기화해야 한다. 채널은 한 Health 소스를 전제로 하며 여러 소스를 공유하면 payload에 소스 식별자를 추가해야 한다. 기본 Domain/Scene Reload 및 활성 씬 객체를 가정하며 비활성화된 Reload 설정은 검증하지 않았다.
