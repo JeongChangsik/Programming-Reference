@@ -1,0 +1,6 @@
+sequenceDiagram
+    Client->>Context: SetStrategy(strategy)
+    Client->>Context: Execute(input)
+    Context->>Strategy: Execute(input)
+    Strategy-->>Context: result
+    Context-->>Client: result
