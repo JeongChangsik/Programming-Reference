@@ -40,6 +40,9 @@ sequenceDiagram
 | Unity | Generic interface | 런타임 | 일반 C# 객체로 행동 분리 |
 | Unity | ScriptableObject | 런타임 | Inspector에서 전략 에셋 선택 |
 
+## Input & Contract Design
+Generic 재사용성과 전략 교체 가능성은 별개다. 공통 실행 데이터, 전략별 설정, 의존성 및 개별 실행 입력을 구분한다. 자세한 설계 기준과 Fat Context, 전략 조합 사례는 [Input Design](InputDesign.md)을 참고한다.
+
 ## Usage
 - [C++](Cpp/Standard/README.md)
 - [C#](CSharp/Standard/README.md)
